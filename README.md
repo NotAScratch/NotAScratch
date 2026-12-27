@@ -21,13 +21,38 @@
 
 ## Lab status
 
-<img src="assets/aqua-abyss/lab-status.svg" width="100%" alt="Research roadmap: the real robot is on phase 1 of 12 (talking to hardware); the simulation twin has finished phase 4 (parity) and is moving to SLAM and Nav2." />
+<img src="assets/aqua-abyss/lab-status-v2.svg" width="100%" alt="Lab status. Real robot: setup done, working on hardware, phase 1 of 12. Simulation twin: survey, model, drive, sensors, parity and room world done; SLAM and Nav2 are current. AQI Monitor: sensor, telemetry and LED panel done; calibration is current. Bandar Sentinel: survey done; the detection approach is current." />
+
+### Up next
+
+**Real robot**
+- [ ] Publish my own LiDAR decoder's scans as a ROS 2 `LaserScan` node
+- [ ] Mask the angles where the LiDAR sees the robot's own body
+- [ ] Send wheel commands over serial with my own code
+
+**Sim twin**
+- [ ] Run `slam_toolbox` and Nav2 in simulation, then the same launch files on the robot
+- [ ] Measure the real steering speed and IMU noise to replace the estimates
+- [ ] Settle on one absolute yaw source for the EKF
+
+**AQI Monitor**
+- [ ] Calibrate the dust sensor's clean-air baseline
+
+**Bandar Sentinel**
+- [ ] Choose the detection and behaviour-classification approach
+- [ ] Settle the architecture, hardware and site requirements
+- [ ] Complete the regulatory and animal-welfare review
+- [ ] Collect a local dataset and build the first prototype
+
+**Further out:** odometry, mapping and SLAM written from scratch, a benchmark against `slam_toolbox` and `cartographer`, then localization, path planning, autonomous exploration and visual SLAM.
 
 <details>
 <summary><b>Recent findings</b></summary>
 <br />
 
 - **Don't trust device names.** `/dev/rplidar` and `RPLIDAR_TYPE` pointed to a Slamtec RPLidar. Tracing the vendor launch files showed the sensor is actually a **YDLIDAR 4ROS** at 512000 baud. I now decode its packet protocol with my own code.
+- **The LiDAR's zero isn't the robot's front.** Straight ahead is at about 303° in the sensor's own angles, and they increase clockwise, the opposite of ROS.
+- **The twin now has a real room.** `office_room` copies the 5 × 3 m room the robot is moving to, with a script that checks the simulated LiDAR against it.
 - **The real EKF runs unchanged in simulation.** It matches within 0.9% on distance and 2.8% on turning.
 - **A bug the twin surfaced:** the robot's shipped EKF config fuses two absolute yaw sources, which makes `/odom` zig-zag.
 
