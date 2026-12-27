@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="485" viewBox="0 0 1200 485" role="img" aria-label="Lab status. Real robot: setup done, working on hardware, phase 1 of 12. Simulation twin: survey, model, drive, sensors, parity and room world done; SLAM and Nav2 are current. AQI Monitor: sensor, telemetry and LED panel done; calibration is current. Bandar Sentinel: survey done; the detection approach is current.">
+<rect x="0.5" y="0.5" width="1199" height="484" rx="16" fill="#060c1a" stroke="#1d3350"/>
+<text x="48" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#2fd8b0" letter-spacing="1.2">REAL ROBOT</text><text x="48" y="97" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8ea6b8">Autonomous-Mapping-and-Navigation</text>
+<line x1="345" y1="70" x2="1120.0" y2="70" stroke="#1d3350" stroke-width="3" stroke-linecap="round"/>
+<line x1="345" y1="70" x2="409.6" y2="70" stroke="#2fd8b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="345.0" cy="70" r="7" fill="#2fd8b0"/>
+<text x="345.0" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Setup</text>
+<circle cx="409.6" cy="70" r="7" fill="#060c1a" stroke="#2fd8b0" stroke-width="2.5"/><circle cx="409.6" cy="70" r="7" fill="none" stroke="#2fd8b0" stroke-width="2"><animate attributeName="r" values="7;16" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="409.6" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#2fd8b0" fill-opacity="1">Hardware</text>
+<circle cx="474.2" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="474.2" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">ROS 2</text>
+<circle cx="538.8" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="538.8" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Odometry</text>
+<circle cx="603.3" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="603.3" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Mapping</text>
+<circle cx="667.9" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="667.9" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Scan match</text>
+<circle cx="732.5" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="732.5" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">SLAM</text>
+<circle cx="797.1" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="797.1" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Benchmark</text>
+<circle cx="861.7" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="861.7" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Localize</text>
+<circle cx="926.2" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="926.2" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Plan</text>
+<circle cx="990.8" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="990.8" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Follow</text>
+<circle cx="1055.4" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="1055.4" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Explore</text>
+<circle cx="1120.0" cy="70" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="1120.0" y="100" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Visual</text>
+<text x="48" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#7fe7dc" letter-spacing="1.2">SIM TWIN</text><text x="48" y="202" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8ea6b8">rosmaster-r2-sim</text>
+<line x1="345" y1="175" x2="1120.0" y2="175" stroke="#1d3350" stroke-width="3" stroke-linecap="round"/>
+<line x1="345" y1="175" x2="1120.0" y2="175" stroke="#7fe7dc" stroke-width="3" stroke-linecap="round"/>
+<circle cx="345.0" cy="175" r="7" fill="#7fe7dc"/>
+<text x="345.0" y="205" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Survey</text>
+<circle cx="474.2" cy="175" r="7" fill="#7fe7dc"/>
+<text x="474.2" y="205" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Model</text>
+<circle cx="603.3" cy="175" r="7" fill="#7fe7dc"/>
+<text x="603.3" y="205" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Drive</text>
+<circle cx="732.5" cy="175" r="7" fill="#7fe7dc"/>
+<text x="732.5" y="205" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Sensors</text>
+<circle cx="861.7" cy="175" r="7" fill="#7fe7dc"/>
+<text x="861.7" y="205" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Parity</text>
+<circle cx="990.8" cy="175" r="7" fill="#7fe7dc"/>
+<text x="990.8" y="205" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Room world</text>
+<circle cx="1120.0" cy="175" r="7" fill="#060c1a" stroke="#7fe7dc" stroke-width="2.5"/><circle cx="1120.0" cy="175" r="7" fill="none" stroke="#7fe7dc" stroke-width="2"><animate attributeName="r" values="7;16" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="1120.0" y="205" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#7fe7dc" fill-opacity="1">SLAM + Nav2</text>
+<text x="48" y="285" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#f9b9cc" letter-spacing="1.2">AIR QUALITY</text><text x="48" y="307" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8ea6b8">AQI-Monitor</text>
+<line x1="345" y1="280" x2="1120.0" y2="280" stroke="#1d3350" stroke-width="3" stroke-linecap="round"/>
+<line x1="345" y1="280" x2="1120.0" y2="280" stroke="#f9b9cc" stroke-width="3" stroke-linecap="round"/>
+<circle cx="345.0" cy="280" r="7" fill="#f9b9cc"/>
+<text x="345.0" y="310" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Sensor</text>
+<circle cx="603.3" cy="280" r="7" fill="#f9b9cc"/>
+<text x="603.3" y="310" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Telemetry</text>
+<circle cx="861.7" cy="280" r="7" fill="#f9b9cc"/>
+<text x="861.7" y="310" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">LED panel</text>
+<circle cx="1120.0" cy="280" r="7" fill="#060c1a" stroke="#f9b9cc" stroke-width="2.5"/><circle cx="1120.0" cy="280" r="7" fill="none" stroke="#f9b9cc" stroke-width="2"><animate attributeName="r" values="7;16" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="1120.0" y="310" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#f9b9cc" fill-opacity="1">Calibration</text>
+<text x="48" y="390" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8fb8ff" letter-spacing="1.2">BANDAR SENTINEL</text><text x="48" y="412" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8ea6b8">Monkey-Deterrence</text>
+<line x1="345" y1="385" x2="1120.0" y2="385" stroke="#1d3350" stroke-width="3" stroke-linecap="round"/>
+<line x1="345" y1="385" x2="474.2" y2="385" stroke="#8fb8ff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="345.0" cy="385" r="7" fill="#8fb8ff"/>
+<text x="345.0" y="415" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#eaf7f4" fill-opacity="0.9">Survey</text>
+<circle cx="474.2" cy="385" r="7" fill="#060c1a" stroke="#8fb8ff" stroke-width="2.5"/><circle cx="474.2" cy="385" r="7" fill="none" stroke="#8fb8ff" stroke-width="2"><animate attributeName="r" values="7;16" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="474.2" y="415" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8fb8ff" fill-opacity="1">Detection</text>
+<circle cx="603.3" cy="385" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="603.3" y="415" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Architecture</text>
+<circle cx="732.5" cy="385" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="732.5" y="415" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Hardware</text>
+<circle cx="861.7" cy="385" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="861.7" y="415" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Sites</text>
+<circle cx="990.8" cy="385" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="990.8" y="415" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Welfare</text>
+<circle cx="1120.0" cy="385" r="6" fill="#060c1a" stroke="#1d3350" stroke-width="2"/>
+<text x="1120.0" y="415" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" fill-opacity="0.75">Prototype</text>
+<g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8ea6b8" transform="translate(48,464)"><circle cx="5" cy="-4" r="5" fill="#eaf7f4" fill-opacity="0.8"/><text x="16" y="0">done</text><circle cx="70" cy="-4" r="5" fill="#060c1a" stroke="#eaf7f4" stroke-width="2"/><text x="81" y="0">current</text><circle cx="150" cy="-4" r="5" fill="#060c1a" stroke="#1d3350" stroke-width="2"/><text x="161" y="0">later</text></g>
+</svg>
